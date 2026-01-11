@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Пиксельная змейка — классическая аркада в браузере. Управляй змейкой стрелками и собирай яблоки!"><meta name="keywords" content="змейка, игра онлайн, пиксельная игра, аркада">
+  <title>Пиксельная змейка</title>
+  <link rel="stylesheet" href="snake.css">
+</head>
+<body>
+  <!-- Меню старта -->
+  <div id="menu">
+    <h1>🐍 Пиксельная змейка</h1>
+    <p>Управляй змейкой стрелками и собирай яблоки!</p>
+    <button onclick="startGame()">Играть!</button>
+  </div>
+
+  <!-- Игровой интерфейс -->
+  <div id="game-container">
+    <div id="score">Счёт: 0</div>
+    <canvas id="game" width="400" height="400"></canvas>
+  </div>
+
+  <!-- Экран конца игры -->
+  <div id="game-over" style="display: none;">
+    <h2>Игра окончена!</h2>
+    <p>Ваш счёт: <span id="final-score">0</span></p>
+    <button onclick="restartGame()">Ещё раз!</button>
+  </div>
+
+  <script src="snake.js"></script>
+</body>
+</html>
